@@ -1,0 +1,113 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+}
+body{
+    background-color:#1a1208; 
+    font-family: Arial, sans-serif;
+    color:#f5efe4; 
+    display: flex;
+    justify-content: center;
+    padding: 40px;
+}
+.card {
+    background-color: #221a0d;
+    width: 700px;
+    border: 1px solid #c9a84c; 
+    text-align: center;
+}
+.top-line,
+.bottom-line {
+    height: 3px;
+    background-color: #c9a84c;
+}
+header{
+    padding: 40px 20px;
+}
+.small-text {
+    font-size: 12px;
+    letter-spacing: 3px;
+    color:#c9a84c;
+    margin-bottom: 15px;
+}
+h1{
+    font-family: Georgia, serif;
+    font-size: 40px;
+    font-weight: normal;
+}
+h1 span {
+    color: #e8c97a;
+    font-style: italic;
+}
+.details {
+    display: flex;
+    justify-content: space-around;
+    border-top: 1px solid #c9a84c;
+    border-bottom: 1px solid #c9a84c;
+}
+.detail-box {
+    padding: 30px;
+    width: 33%;
+}
+.icon {
+    width: 25px;
+    height: 25px;
+    margin-bottom: 10px;
+}
+.time-icon {
+    filter: invert(76%) sepia(28%) saturate(600%) hue-rotate(10deg);
+}
+.location-icon{
+    filter: invert(90%) sepia(30%) saturate(100%) hue-rotate(10deg);
+}
+.label {
+    font-size: 12px;
+    letter-spacing: 2px;
+    color: #c9a84c;
+    margin-bottom: 10px;
+}
+.content {
+    padding: 40px 60px;
+}
+.description {
+    font-family: Georgia, serif;
+    font-style: italic;
+    margin-bottom: 40px;
+    line-height: 1.6;
+}
+.dress {
+    border: 1px solid #c9a84c;
+    display: inline-block;
+    padding: 10px 25px;
+    margin-bottom: 40px;
+    font-size: 12px;
+    letter-spacing: 2px;
+    color: #c9a84c;
+}
+.rsvp .note {
+    font-size: 12px;
+    margin-bottom: 15px;
+    letter-spacing: 1px;
+}
+.rsvp a {
+    background-color: #e8c97a;
+    color: #1a1208;
+    text-decoration: none;
+    padding: 15px 40px;
+    display: inline-block;
+    margin-bottom: 15px;
+    font-weight: bold;
+}
+.rsvp a:hover {
+    background-color: #c9a84c;
+}
+.deadline {
+    font-size: 12px;
+    color: #c9a84c;
+}
+footer {
+    padding: 20px;
+    font-size: 12px;
+    border-top: 1px solid #c9a84c;
+}
